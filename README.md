@@ -1,5 +1,15 @@
 # Capri Desktop Animations
 
+## Credits and original references
+
+A big thank-you to **CD PROJEKT RED** and the **Cyberpunk: Edgerunners** creative team. The [official Capri cosplay guide](https://cyberpunk.cdn.cdpr.app/cosplay-guides/CAPRI_COSPLAY_GUIDE_EN.pdf) supplied the character reference and the original guide artwork used for cutouts in these animation studies. [Get the original guide from Cyberpunk.net](https://www.cyberpunk.net/en/cosplay-guides).
+
+Thanks also to **[mochiiwuff's Capri Desktop](https://github.com/mochiiwuff/capri-desktop)** for the upstream desktop project, **[Lachy's Capri Desktop](https://github.com/lachydotmcg/capri-desktop)** for the [perch pose reference](https://github.com/lachydotmcg/capri-desktop/blob/main/assets/sprites/perch_blink.png), and **[CapriChooms / CapriCore](https://github.com/CapriChooms/CapriCore)** for the [eye-expression reference set](https://github.com/CapriChooms/CapriCore/tree/main/assets/capri/sprites/v1).
+
+This is an **unofficial, non-commercial fan project**, not approved or endorsed by CD PROJEKT RED or the anime's rights holders. Character artwork and source references retain their respective rights. The MIT license applies only to the standalone cursor-following code and its documentation, not the character artwork, guide cutouts, or reference sprites. See [CD PROJEKT RED's Fan Content Guidelines](https://www.cdprojektred.com/en/fan-content).
+
+## Guide R1 gallery
+
 [**Full-resolution gallery**](https://github.com/Relos1436/capri-desktop-animations/releases/tag/guide-r1) · [All 14 GIFs · 1.23 GB](https://github.com/Relos1436/capri-desktop-animations/releases/download/guide-r1/Capri-R1-All-14-Full.zip) · [Compact gallery · 34 MB](https://github.com/Relos1436/capri-desktop-animations/releases/download/guide-r1/Capri-R1-All-14-Previews.zip) · [Motion lab](effects/)
 
 Eleven idle poses, a rotating view, a mask expression sheet and a teleport into a window seat. Click an animation to download its full-resolution GIF at 25 fps. For offline viewing, extract either ZIP and open `Index.html`.
@@ -75,11 +85,3 @@ The green mask sheet includes all 16 expressions, reactions and the Many Eyes do
 ![A pointing reach with a single fingertip discharge](previews/Redline-Fingertip.gif)
 
 This additional GIF shows the zap on the pointing pose. The effect module takes a fingertip position from your animation. The gallery archives above contain the 14 numbered animations.
-
-## Credits and original references
-
-A big thank-you to **CD PROJEKT RED** and the **Cyberpunk: Edgerunners** creative team. The [official Capri cosplay guide](https://cyberpunk.cdn.cdpr.app/cosplay-guides/CAPRI_COSPLAY_GUIDE_EN.pdf) supplied the character reference and the original guide artwork used for cutouts in these animation studies. [Get the original guide from Cyberpunk.net](https://www.cyberpunk.net/en/cosplay-guides).
-
-Thanks also to **[mochiiwuff's Capri Desktop](https://github.com/mochiiwuff/capri-desktop)** for the upstream desktop project, **[Lachy's Capri Desktop](https://github.com/lachydotmcg/capri-desktop)** for the [perch pose reference](https://github.com/lachydotmcg/capri-desktop/blob/main/assets/sprites/perch_blink.png), and **[CapriChooms / CapriCore](https://github.com/CapriChooms/CapriCore)** for the [eye-expression reference set](https://github.com/CapriChooms/CapriCore/tree/main/assets/capri/sprites/v1).
-
-This is an **unofficial, non-commercial fan project**, not approved or endorsed by CD PROJEKT RED or the anime's rights holders. Character artwork and source references retain their respective rights. The MIT license applies only to the standalone cursor-following code and its documentation, not the character artwork, guide cutouts, or reference sprites. See [CD PROJEKT RED's Fan Content Guidelines](https://www.cdprojektred.com/en/fan-content).
