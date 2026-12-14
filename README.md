@@ -1,8 +1,12 @@
 # Capri Desktop Animations
 
-Unofficial, non-commercial fan project. Not approved by or affiliated with CD PROJEKT RED.
+## Credits and original references
 
-This is a showcase for animation studies. A public repository does not grant reuse rights to the character or source artwork.
+A big thank-you to **CD PROJEKT RED** and the **Cyberpunk: Edgerunners** creative team. The [official Capri cosplay guide](https://cyberpunk.cdn.cdpr.app/cosplay-guides/CAPRI_COSPLAY_GUIDE_EN.pdf) supplied the character reference and the original guide artwork used for cutouts in these animation studies. [Get the original guide from Cyberpunk.net](https://www.cyberpunk.net/en/cosplay-guides).
+
+Thanks also to **[mochiiwuff's Capri Desktop](https://github.com/mochiiwuff/capri-desktop)** for the upstream desktop project, **[Lachy's Capri Desktop](https://github.com/lachydotmcg/capri-desktop)** for the [perch pose reference](https://github.com/lachydotmcg/capri-desktop/blob/main/assets/sprites/perch_blink.png), and **[CapriChooms / CapriCore](https://github.com/CapriChooms/CapriCore)** for the [eye-expression reference set](https://github.com/CapriChooms/CapriCore/tree/main/assets/capri/sprites/v1).
+
+This is an **unofficial, non-commercial fan project**, not approved or endorsed by CD PROJEKT RED or the anime's rights holders. Character artwork and source references retain their respective rights. The MIT license applies only to the standalone cursor-following code and its documentation, not the character artwork, guide cutouts, or reference sprites. See [CD PROJEKT RED's Fan Content Guidelines](https://www.cdprojektred.com/en/fan-content).
 
 ## Pose index
 
