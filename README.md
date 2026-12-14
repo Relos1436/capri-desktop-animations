@@ -24,3 +24,7 @@ The full-resolution gallery and downloadable assets are not published here yet.
 | Green mask expressions | 2304 × 4017 | 20.6 MB |
 | Diagonal Shatter to Seated A | 6466 × 5327 | 124.7 MB |
 | Full turn in place | 2350 × 4382 | 266.8 MB |
+
+## Reusable code
+
+[Cursor-following eyes](eye-tracking/) is a standalone JavaScript module under MIT. It includes tests and does not contain Capri artwork, the full desktop application, or webcam access. The code license does not cover art.
