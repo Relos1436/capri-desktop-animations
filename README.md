@@ -8,6 +8,12 @@ Thanks also to **[mochiiwuff's Capri Desktop](https://github.com/mochiiwuff/capr
 
 This is an **unofficial, non-commercial fan project**, not approved or endorsed by CD PROJEKT RED or the anime's rights holders. Character artwork and source references retain their respective rights. The MIT license applies only to the standalone cursor-following code and its documentation, not the character artwork, guide cutouts, or reference sprites. See [CD PROJEKT RED's Fan Content Guidelines](https://www.cdprojektred.com/en/fan-content).
 
+## Drawings and layers
+
+[**Browse the artwork**](artwork/) · [Original drawings and layers](artwork/source/) · [Complete poses](artwork/poses/) · [Action stills](artwork/actions/) · [Mask images](artwork/masks/)
+
+The artwork collection contains 69 original PNGs and 41 transparent exports from Capri 0.5.2. For the two window-corner poses, use the left and right perch drawings.
+
 ## Guide R1 gallery
 
 [**Full-resolution gallery**](https://github.com/Relos1436/capri-desktop-animations/releases/tag/guide-r1) · [All 14 GIFs · 1.23 GB](https://github.com/Relos1436/capri-desktop-animations/releases/download/guide-r1/Capri-R1-All-14-Full.zip) · [Compact gallery · 34 MB](https://github.com/Relos1436/capri-desktop-animations/releases/download/guide-r1/Capri-R1-All-14-Previews.zip) · [Motion lab](effects/)

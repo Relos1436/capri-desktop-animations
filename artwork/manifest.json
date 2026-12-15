@@ -1,0 +1,772 @@
+[
+  {
+    "path": "actions/Front-A-point-black.png",
+    "width": 1758,
+    "height": 3516,
+    "hasAlpha": true,
+    "sha256": "3e41aebe99ab594fda33a23f7c59c9436a51f3870faa04eb7253959387cff22a"
+  },
+  {
+    "path": "actions/Front-A-point-red.png",
+    "width": 1937,
+    "height": 3516,
+    "hasAlpha": true,
+    "sha256": "59efabb3e41faaaa335d5bfcf303d6c150192b28412756ffbf35c958ccc8467b"
+  },
+  {
+    "path": "actions/Front-B-point-black.png",
+    "width": 1937,
+    "height": 3496,
+    "hasAlpha": true,
+    "sha256": "f20677dff41b2aff2cdf603f46b32640ecd290df15bae114fae0528748ccf52e"
+  },
+  {
+    "path": "actions/Front-B-point-red.png",
+    "width": 1758,
+    "height": 3496,
+    "hasAlpha": true,
+    "sha256": "b3912fa665bc897d6ed5ebd6d37378c83b40be21d49bcb0ecb2c4172b9112bc8"
+  },
+  {
+    "path": "actions/flight.png",
+    "width": 1683,
+    "height": 3482,
+    "hasAlpha": true,
+    "sha256": "f26f34abc3eea000459547d47f078d90a6b39bb081f86561ad067534c48a98e1"
+  },
+  {
+    "path": "actions/held.png",
+    "width": 1628,
+    "height": 3502,
+    "hasAlpha": true,
+    "sha256": "6d43ae47c45810f3f9a1e92d0607d47d03b4049c9c51b1e12a8ff144e6e275b6"
+  },
+  {
+    "path": "actions/land.png",
+    "width": 1628,
+    "height": 3269,
+    "hasAlpha": true,
+    "sha256": "189f09af9ede9fc7b59a7d118f6feb7d8909e52284c3bb7e61393ca417653c97"
+  },
+  {
+    "path": "actions/peek-left.png",
+    "width": 1789,
+    "height": 3623,
+    "hasAlpha": true,
+    "sha256": "ce4882e4a510c18c6604ae330b698ac4ae62828cb67873c69bb1b39c804094e2"
+  },
+  {
+    "path": "actions/peek-right.png",
+    "width": 1708,
+    "height": 3627,
+    "hasAlpha": true,
+    "sha256": "78b876e0f111d355f93264072e82bd139af0d1fe074aaa60c1038e513a1a3ac2"
+  },
+  {
+    "path": "actions/peek-top.png",
+    "width": 1770,
+    "height": 3527,
+    "hasAlpha": true,
+    "sha256": "870e1ca774c90ad98b050f8093e741de2c017f5b909a99bba34c208fcbf982e9"
+  },
+  {
+    "path": "masks/Annoyed.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "1d1958bf78b0a450a8296689c9571f8261e24f7d4cf6e9c9132384e9d5f9f682"
+  },
+  {
+    "path": "masks/Attentive.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "2e4f0f4d99f4451924e9ba54a141cbaa6ae02d9a661db437431c4b1aaa69cea3"
+  },
+  {
+    "path": "masks/Blank.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "7e92968abc873ac6e0d95f6399bb4f7aa35492fe5855d8d3e3119f4b52aa6305"
+  },
+  {
+    "path": "masks/Blink.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "76ad57cd68ab52173204b6fe8721b3c1893f5ed3313ef57830c5acfaa13d935c"
+  },
+  {
+    "path": "masks/Concerned.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "6e885e571725cb6e4917dc05cdb2abc3b1392cecfdb87e5e05974a3fa0ac1b24"
+  },
+  {
+    "path": "masks/Embarrassed.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "75e2898363ceed7d9d66cec4223416aa3e5b5703a6e4c5e873e164d9b7912f90"
+  },
+  {
+    "path": "masks/Excited.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "e7c862afe264ee2a5b8db058d169a7333364a849e2d9baa334bb6907432ba2ec"
+  },
+  {
+    "path": "masks/Flirty.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "15b20907d79b3b3815e8d39feb1aaf95bb7a358b4f436ae47ea0d9d9beb5d284"
+  },
+  {
+    "path": "masks/Focused.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "36c0595defeca2946ec191a092aed35a20c9bacaac4aef821412386787c78f79"
+  },
+  {
+    "path": "masks/Happy.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "c270045b7151afcc9d3157b1caf3d348de9073e3667129bf5bcb45add774977c"
+  },
+  {
+    "path": "masks/Laughing.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "c5d77b216cb859ac5d6de678345483c8b4b691a8eb6b9e3781d2fe5858dc3c1c"
+  },
+  {
+    "path": "masks/Many-Eyes.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "9e80f20c9d934c9a9256f5103ea2a69df59f767cdca118a743074fbaa093bb3e"
+  },
+  {
+    "path": "masks/Neutral.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "d96f9a34ee72e278d833ce8c0bba07d588f91de1214063cb2033705489babd78"
+  },
+  {
+    "path": "masks/Sad.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "1c0565ed3e10f8a11d2316a5fcfdf402c190006ee075c6c13379d25cc83f3c41"
+  },
+  {
+    "path": "masks/Skeptical.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "c7f48866a783642d92a4c01274d14831125396745542f0446ae6ed5d04c3365a"
+  },
+  {
+    "path": "masks/Sleeping.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "565554f860141de883e8daed2fd3df140db9772a83fc6c3fd226da1610cf76c9"
+  },
+  {
+    "path": "masks/Sleepy.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "9d1f138a599fac33f575cadd3ca4f39831faeebe14ff85b942999182f5e4562b"
+  },
+  {
+    "path": "masks/Smirk.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "7be467d0ce165eaaf033e3cd0a94833646167a675c35174bf41ee2dc02b8486d"
+  },
+  {
+    "path": "masks/Surprised.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "3d6a0dbe7eba41c18db7d2223a24927ce016c0437a67c983d1c6a622824ba3a7"
+  },
+  {
+    "path": "masks/Thinking.png",
+    "width": 1032,
+    "height": 1572,
+    "hasAlpha": true,
+    "sha256": "4890272e7b254bd36bcce4aad4d7eb9a009cf2c4d7f5c8061e0b61ed56dfddf2"
+  },
+  {
+    "path": "poses/01-Front-A.png",
+    "width": 1628,
+    "height": 3516,
+    "hasAlpha": true,
+    "sha256": "b0c6810fd944cf3bd0dbd1a9e0fb91d094da1ca8c3182e5c382aa85a2d9f9a74"
+  },
+  {
+    "path": "poses/02-Front-B.png",
+    "width": 1628,
+    "height": 3496,
+    "hasAlpha": true,
+    "sha256": "4dc316e1fea95d5946b110bad2df028b83a462ae9133bf6ad45fa6457bdb592a"
+  },
+  {
+    "path": "poses/03-Left-profile.png",
+    "width": 991,
+    "height": 2006,
+    "hasAlpha": true,
+    "sha256": "b14b5400683610adb804455c910c4777d51fcca2e0b3f4fefdcea66858071925"
+  },
+  {
+    "path": "poses/04-Right-profile.png",
+    "width": 991,
+    "height": 2006,
+    "hasAlpha": true,
+    "sha256": "81224ae2fee76d8452ecdcbf659504a1af0f3f74dd15c656010f148f78e1e319"
+  },
+  {
+    "path": "poses/05-Rear.png",
+    "width": 1569,
+    "height": 3508,
+    "hasAlpha": true,
+    "sha256": "b9e089dfc4a29aaaa11923eb8b488165d0cb881af3f9926787f6a1fe112f029b"
+  },
+  {
+    "path": "poses/06-Seated-A.png",
+    "width": 1661,
+    "height": 3040,
+    "hasAlpha": true,
+    "sha256": "b8ba4cafeef51dc7421995ca7086c65fb5a6ccc74c3d98288df65c6c9589b5ef"
+  },
+  {
+    "path": "poses/07-Seated-B.png",
+    "width": 1946,
+    "height": 2414,
+    "hasAlpha": true,
+    "sha256": "2b0407c445d5b3b97cd9a9cd1ec6b934fdebf1c31a8bc0eeb9763ebb5138673d"
+  },
+  {
+    "path": "poses/08-Left-recline.png",
+    "width": 1729,
+    "height": 1108,
+    "hasAlpha": true,
+    "sha256": "e26cbba4c33ad251536c43084f89e1842a8cbef052eb38b0e2a8247814860d40"
+  },
+  {
+    "path": "poses/09-Right-recline.png",
+    "width": 1713,
+    "height": 1121,
+    "hasAlpha": true,
+    "sha256": "0675c7a3591fb2e25a6a4b57bc1c29f185d896d28831380adecd07c9f8b82fd7"
+  },
+  {
+    "path": "poses/10-Left-perch.png",
+    "width": 1261,
+    "height": 1758,
+    "hasAlpha": true,
+    "sha256": "360c0693aa0e0f17f290659eea63a6bb6d2fc7f5967aa4e7c6a68045ea53b812"
+  },
+  {
+    "path": "poses/11-Right-perch.png",
+    "width": 1267,
+    "height": 1758,
+    "hasAlpha": true,
+    "sha256": "ede3e8426d923320c59ca5518abaed49e16b97f5462c5be3345a31c7bee0d3e2"
+  },
+  {
+    "path": "source/front-keys/Capri-F000.png",
+    "width": 1624,
+    "height": 3524,
+    "hasAlpha": true,
+    "sha256": "1d6809850ea9351bcefc2c5370120506a8092053177c7d6b0c499d9b9734ddec"
+  },
+  {
+    "path": "source/front-keys/Capri-F021.png",
+    "width": 1624,
+    "height": 3524,
+    "hasAlpha": true,
+    "sha256": "c7cef17d66087f309313ae6284b7b4b252b2ed63e95abc3b05bd9bc885f4c771"
+  },
+  {
+    "path": "source/front-keys/Capri-F036.png",
+    "width": 1624,
+    "height": 3524,
+    "hasAlpha": true,
+    "sha256": "7cf7fb37a19c125993c715f1074fc8f0c27684bdea9d9feab7b59ae4573497e6"
+  },
+  {
+    "path": "source/masters/Front-A.png",
+    "width": 2349,
+    "height": 3759,
+    "hasAlpha": true,
+    "sha256": "88264c2fc22fee1f90574e7403de832ec6ee5ba548605d1853035536c2c96a3d"
+  },
+  {
+    "path": "source/masters/Front-B.png",
+    "width": 2349,
+    "height": 3759,
+    "hasAlpha": true,
+    "sha256": "3f078137073391caabdcbf17290c995cff93cdc5d6da0c772f9b98b7f0fd5488"
+  },
+  {
+    "path": "source/masters/Rear.png",
+    "width": 2333,
+    "height": 3733,
+    "hasAlpha": true,
+    "sha256": "5001a9e71791c9b7e0ccf66e8cb92816cc40507be8122f8219c1f60edc69a998"
+  },
+  {
+    "path": "source/masters/Recline-L.png",
+    "width": 1488,
+    "height": 1057,
+    "hasAlpha": true,
+    "sha256": "7d5f4904d4155e0b4534638a37d2c817e224bb82d6760d7b1076f5d38d37c1aa"
+  },
+  {
+    "path": "source/masters/Recline-R.png",
+    "width": 1502,
+    "height": 1047,
+    "hasAlpha": true,
+    "sha256": "5dd0711edb6a9d4ce452e3aaea58a8befa6e0a4e49af6c15761d84e282835c6c"
+  },
+  {
+    "path": "source/masters/Seat-A.png",
+    "width": 2112,
+    "height": 3664,
+    "hasAlpha": true,
+    "sha256": "10c944c627fa5f84a1301555b331bb717951b121a884855828aecfd8d8ee0286"
+  },
+  {
+    "path": "source/masters/Seat-B.png",
+    "width": 2112,
+    "height": 3664,
+    "hasAlpha": true,
+    "sha256": "82a57c12208cbcf7264d03573a1871e20656964e3056037c977b72fa8bf568a1"
+  },
+  {
+    "path": "source/masters/Side-L.png",
+    "width": 982,
+    "height": 1998,
+    "hasAlpha": true,
+    "sha256": "bb4a68209a69e0ac3533eaffa8ecaa0f20bde32a92a243011b34e3054a044d96"
+  },
+  {
+    "path": "source/masters/Side-R.png",
+    "width": 982,
+    "height": 1998,
+    "hasAlpha": true,
+    "sha256": "b521291a5c88888707e376ac7ad7c884adb9b809ff69985e481ca11d5d9b5c46"
+  },
+  {
+    "path": "source/mouths/Front-A.png",
+    "width": 95,
+    "height": 46,
+    "hasAlpha": true,
+    "sha256": "d1c7602f206bdcfbdafd471671d30400b8d1d937246b329897006539e523410f"
+  },
+  {
+    "path": "source/mouths/Front-B.png",
+    "width": 95,
+    "height": 46,
+    "hasAlpha": true,
+    "sha256": "523c920238dee12af2f5c94430d66f10b136ca5eab73040ba9296b081f5f21d7"
+  },
+  {
+    "path": "source/mouths/Recline-L.png",
+    "width": 45,
+    "height": 32,
+    "hasAlpha": true,
+    "sha256": "20e84de85773f919bd944e5e92c6b446d0662cfdfc22ca1ed31a262262920068"
+  },
+  {
+    "path": "source/mouths/Recline-R.png",
+    "width": 42,
+    "height": 28,
+    "hasAlpha": true,
+    "sha256": "d2087bfe17f0a21065964946792e8f6e42cf7639709b06ab93062faf5a619fcd"
+  },
+  {
+    "path": "source/mouths/Seat-A.png",
+    "width": 94,
+    "height": 45,
+    "hasAlpha": true,
+    "sha256": "ac2bd67b504f9aeb85f6abaa112cf772a13e2026975919d91d16ecc688fb54d5"
+  },
+  {
+    "path": "source/mouths/Seat-B.png",
+    "width": 94,
+    "height": 45,
+    "hasAlpha": true,
+    "sha256": "ac2bd67b504f9aeb85f6abaa112cf772a13e2026975919d91d16ecc688fb54d5"
+  },
+  {
+    "path": "source/mouths/Side-L.png",
+    "width": 52,
+    "height": 40,
+    "hasAlpha": true,
+    "sha256": "bdf104cf2103473fdb9184035500ee28829f48d0208f59f00b08fe3532c02d06"
+  },
+  {
+    "path": "source/mouths/Side-R.png",
+    "width": 48,
+    "height": 36,
+    "hasAlpha": true,
+    "sha256": "e385efa448d05609b49dfa0a8aff26e17765a78a7e90760ce3f78bf8f6aa2efe"
+  },
+  {
+    "path": "source/perches/left/Face.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "ec26c8d4c8a2caacc58348404135b48b44a509845ad7de82c8b54a987867805b"
+  },
+  {
+    "path": "source/perches/left/Mane.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "9b2b7846b802cf80d414faf5277bf77b7c9440d898ddc6d111ac1598489f7471"
+  },
+  {
+    "path": "source/perches/left/Neck.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "c19e416a5480338e80f8a401ba2fb7e95756bff7bb74654c99d45621e96adecd"
+  },
+  {
+    "path": "source/perches/left/OpenEye.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "c581ef4140ce5403816798ef32611a19a035d2699463f381330d52ebeaacc24d"
+  },
+  {
+    "path": "source/perches/left/Planted.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "85b8903605c2b5941ef1b1f2420f9f23f53639267f2c8efdc8e1508a6ef2a5ed"
+  },
+  {
+    "path": "source/perches/left/RubyTip.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "a20a5256fd73ea16c65130b5e7f295c361f60aec298a252a89d253263a088460"
+  },
+  {
+    "path": "source/perches/left/RubyTop.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "1fbf4a98e18e6f79396101d6d10a8eb3537ebea4deb20c9a3ffb6410db749b92"
+  },
+  {
+    "path": "source/perches/left/left0.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "cbbc0cc844c0d23c8712fef36d0e5c74c43377be700c1d04adf67a8711c3d26a"
+  },
+  {
+    "path": "source/perches/left/left1.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "e9518fc7dd139994f3170ac4470c94cfd7b678b4dac7da4e78329f57ce2325c7"
+  },
+  {
+    "path": "source/perches/left/left3.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "1a0a2efc8213bb7978ca23b870e9e0ebb9201f98965187a6f4e3a9707bb12ca5"
+  },
+  {
+    "path": "source/perches/left/left4.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "bfd5e4040895b50203a806fc9a2e3044d0711bb3b27f0303ea91f6b9266440b1"
+  },
+  {
+    "path": "source/perches/right/Chunky.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "d036514f0a09aec242e0cffb5f5367feee4f9072acfcb459b2a8701553a9b5ec"
+  },
+  {
+    "path": "source/perches/right/Face.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "148919df3ca8f200ed503dce8dc5677067ccb510e3cc4a1296468f53771b36d1"
+  },
+  {
+    "path": "source/perches/right/Mane.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "d5b16a43152ce43348d6f916c818a73ff86e2534a16e13a9c36813ea27d8dffe"
+  },
+  {
+    "path": "source/perches/right/Neck.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "4d36fdf0563d073df306d20ffdddf122c240dc3710ae7b8862a0fd8cbe975fc1"
+  },
+  {
+    "path": "source/perches/right/OpenEye.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "43a5e7c329670170a43c0f28f2dd0857eda0daf6236160e87fdbc440e5b38548"
+  },
+  {
+    "path": "source/perches/right/Planted.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "aae9715f1bd032ce6c118d7aafb3acb1016c212c5d5ca81005d6e8c9c75f4b5d"
+  },
+  {
+    "path": "source/perches/right/RubyTip.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "1c65cf7ca98d2fa6c4678e0f3bebda7cb4bc77bbd414d5e331f2eb3028c25328"
+  },
+  {
+    "path": "source/perches/right/RubyTop.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "6c10877a4b2f034e572e05755ced6a1839463b652e9472b0b83ee3b95d5e256f"
+  },
+  {
+    "path": "source/perches/right/Slim.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "ec388f7c30f9b3fac4643dde445c358fef90a060ac891daf4d10366d0755736f"
+  },
+  {
+    "path": "source/perches/right/right3.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "9b45dd25c7d5159427914bf383d5d01d9cbe5cd4f300a5fb986fc90c8187e2b4"
+  },
+  {
+    "path": "source/perches/right/right4.png",
+    "width": 1420,
+    "height": 2010,
+    "hasAlpha": true,
+    "sha256": "0fcff41b2826abd40e0407f82b29ea65d9b3432ffff74c3b5b2bffeb1b3ab83a"
+  },
+  {
+    "path": "source/reclining/Calf-L.png",
+    "width": 1488,
+    "height": 1057,
+    "hasAlpha": true,
+    "sha256": "ca823214ae294939f14565d3c4a658dc0746eb93198429a1481b168079a6102f"
+  },
+  {
+    "path": "source/reclining/Calf-R.png",
+    "width": 1502,
+    "height": 1047,
+    "hasAlpha": true,
+    "sha256": "b60682ad05cd604ffe2000a624132e4a4fc2c3a8eaf6782b2ef927aa1274a626"
+  },
+  {
+    "path": "source/seated/Base-A.png",
+    "width": 2112,
+    "height": 3664,
+    "hasAlpha": true,
+    "sha256": "fcd15710d1da66ff75cb4706df9ff95e4ffd7add900de993dcc498b85dc0190b"
+  },
+  {
+    "path": "source/seated/Base-B.png",
+    "width": 2112,
+    "height": 3664,
+    "hasAlpha": true,
+    "sha256": "87d39d698fea8d39d57d7c996accf251af41647c73944af693e87dfd2c37435a"
+  },
+  {
+    "path": "source/seated/Ink.png",
+    "width": 406,
+    "height": 375,
+    "hasAlpha": false,
+    "sha256": "e395e36bb7c9fbd9de43fc18918ec60ad2c0edbe2a311bfc14837c3eba22fa98"
+  },
+  {
+    "path": "source/seated/Paint-A.png",
+    "width": 528,
+    "height": 814,
+    "hasAlpha": true,
+    "sha256": "3316f97f9d04375e9e54348852b7b89e81073e591ee528ed5d426ecd8f6a09db"
+  },
+  {
+    "path": "source/seated/Paint-B.png",
+    "width": 528,
+    "height": 814,
+    "hasAlpha": true,
+    "sha256": "7202c068d3cb7289f12474f7f653480a6ca565fde0824186d9c03c55d29a16b0"
+  },
+  {
+    "path": "source/standing/front/Ink.png",
+    "width": 516,
+    "height": 1120,
+    "hasAlpha": false,
+    "sha256": "3ffe507a7fe39240b162aef8d6ea2eab86ef1ef25c3f9f440addbf02c6ed3b3d"
+  },
+  {
+    "path": "source/standing/left/Ink.png",
+    "width": 982,
+    "height": 1399,
+    "hasAlpha": false,
+    "sha256": "2cabc731ead5ed8f3c4683420a0e1b1330bae6b526d19a2a86c9210cc90a93c3"
+  },
+  {
+    "path": "source/standing/left/Shard-0.png",
+    "width": 191,
+    "height": 497,
+    "hasAlpha": true,
+    "sha256": "ff588f88311061adaf2daea09193f1fa11226ce6500a05ea34cce0263a32efdd"
+  },
+  {
+    "path": "source/standing/left/Shard-1.png",
+    "width": 147,
+    "height": 414,
+    "hasAlpha": true,
+    "sha256": "6c556364d376563a5b976333589494af291d993b28cfe70c3345c22a75dd3285"
+  },
+  {
+    "path": "source/standing/left/Shard-2.png",
+    "width": 184,
+    "height": 585,
+    "hasAlpha": true,
+    "sha256": "91386e9b4b4f82881ff8e448e14e0b8707c0cacf72e0a81d9e88d2ee91c95e70"
+  },
+  {
+    "path": "source/standing/left/Shard-3.png",
+    "width": 41,
+    "height": 159,
+    "hasAlpha": true,
+    "sha256": "99c92803cbc2f3c7b2ae6eb37eddb13875c227adc7c2854d633d0379ad79e037"
+  },
+  {
+    "path": "source/standing/left/Shard-4.png",
+    "width": 70,
+    "height": 206,
+    "hasAlpha": true,
+    "sha256": "3105caa8296218a2de523bd78f4f9f1750bcb8445d975e873723666e93cc177d"
+  },
+  {
+    "path": "source/standing/rear/Base.png",
+    "width": 1710,
+    "height": 3648,
+    "hasAlpha": true,
+    "sha256": "82184ea31cb377eddb8cf97fad594a12a00498acc8fc8f08b5b6080384bf9cc8"
+  },
+  {
+    "path": "source/standing/rear/Ink.png",
+    "width": 1710,
+    "height": 2554,
+    "hasAlpha": false,
+    "sha256": "207fe153c1b99b05f16c74190a16afbd16b81206a0409bd904485620e6c54a2f"
+  },
+  {
+    "path": "source/standing/rear/Shard-0.png",
+    "width": 145,
+    "height": 808,
+    "hasAlpha": true,
+    "sha256": "787b8f0e4aa023ea33a4537360c5ddc1fe4ba0cf9ade6155b227d309db3281e6"
+  },
+  {
+    "path": "source/standing/rear/Shard-1.png",
+    "width": 173,
+    "height": 389,
+    "hasAlpha": true,
+    "sha256": "3ca159c0e8455339caafe8a9b15f3e2f01f50615acfd1816be439d5e49f93fc4"
+  },
+  {
+    "path": "source/standing/rear/Shard-2.png",
+    "width": 119,
+    "height": 617,
+    "hasAlpha": true,
+    "sha256": "9eb6db07ae09fd8840dc53e6dcc85145c09c1d623968e12a9856dd3f3fd4e6e9"
+  },
+  {
+    "path": "source/standing/rear/Shard-3.png",
+    "width": 240,
+    "height": 709,
+    "hasAlpha": true,
+    "sha256": "29d179bd3502610fcad1200954537ecffe9e41c32265bb5bce5573d146969c17"
+  },
+  {
+    "path": "source/standing/rear/Shard-4.png",
+    "width": 109,
+    "height": 333,
+    "hasAlpha": true,
+    "sha256": "8107b622575f1ceccd1abc6f28c51658498e8f55b655c3b71c947ff5395a01a4"
+  },
+  {
+    "path": "source/standing/right/Ink.png",
+    "width": 982,
+    "height": 1399,
+    "hasAlpha": false,
+    "sha256": "6c91cae5f9e78e09d380c7be1825c5aecb6a7079b379cea4b2488ba9744e2be7"
+  },
+  {
+    "path": "source/standing/right/Shard-0.png",
+    "width": 269,
+    "height": 497,
+    "hasAlpha": true,
+    "sha256": "01cdd41f23037645c81d876da4033353f76116ba5e7dce1da4a0f92c7b577e4c"
+  },
+  {
+    "path": "source/standing/right/Shard-1.png",
+    "width": 147,
+    "height": 414,
+    "hasAlpha": true,
+    "sha256": "f0ec398171ab92876fbe8d9cee75f50d6b26f91612c5a587104601838584baee"
+  },
+  {
+    "path": "source/standing/right/Shard-2.png",
+    "width": 184,
+    "height": 585,
+    "hasAlpha": true,
+    "sha256": "3e9e8405eaca609b91d8e26caaaa46edc69ab16224eec100e02ca163d48edefe"
+  },
+  {
+    "path": "source/standing/right/Shard-3.png",
+    "width": 41,
+    "height": 159,
+    "hasAlpha": true,
+    "sha256": "e300282fa0d4698bd292d5da9276e64b386cbbed1ff33e1f4eb69f869342e776"
+  },
+  {
+    "path": "source/standing/right/Shard-4.png",
+    "width": 70,
+    "height": 206,
+    "hasAlpha": true,
+    "sha256": "ffe40193c50e54b9cbdb5913fdc7ba01acff34d57b81a1bcf28ea9068028c27d"
+  }
+]

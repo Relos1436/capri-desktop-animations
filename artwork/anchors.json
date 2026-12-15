@@ -1,0 +1,289 @@
+{
+  "poses/01-Front-A.png": {
+    "pivot": [
+      758,
+      3492
+    ],
+    "scale": 8.39047619047619
+  },
+  "poses/02-Front-B.png": {
+    "pivot": [
+      870,
+      3492
+    ],
+    "scale": 8.39047619047619
+  },
+  "poses/03-Left-profile.png": {
+    "pivot": [
+      362,
+      2002
+    ],
+    "scale": 4.757142857142857
+  },
+  "poses/04-Right-profile.png": {
+    "pivot": [
+      628,
+      2002
+    ],
+    "scale": 4.757142857142857
+  },
+  "poses/05-Rear.png": {
+    "pivot": [
+      811,
+      3504
+    ],
+    "scale": 8.333333333333334
+  },
+  "poses/06-Seated-A.png": {
+    "pivot": [
+      898,
+      2104
+    ],
+    "scale": 8.685714285714285
+  },
+  "poses/07-Seated-B.png": {
+    "pivot": [
+      924,
+      2104
+    ],
+    "scale": 8.685714285714285
+  },
+  "poses/08-Left-recline.png": {
+    "pivot": [
+      874,
+      543
+    ],
+    "scale": 4.757142857142857
+  },
+  "poses/09-Right-recline.png": {
+    "pivot": [
+      871,
+      546
+    ],
+    "scale": 4.757142857142857
+  },
+  "poses/10-Left-perch.png": {
+    "pivot": [
+      828,
+      1192
+    ],
+    "scale": 4.757142857142857
+  },
+  "poses/11-Right-perch.png": {
+    "pivot": [
+      507,
+      1192
+    ],
+    "scale": 4.757142857142857
+  },
+  "actions/Front-A-point-black.png": {
+    "pivot": [
+      888,
+      3492
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/Front-A-point-red.png": {
+    "pivot": [
+      758,
+      3492
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/Front-B-point-black.png": {
+    "pivot": [
+      1179,
+      3492
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/Front-B-point-red.png": {
+    "pivot": [
+      870,
+      3492
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/held.png": {
+    "pivot": [
+      758,
+      3516
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/flight.png": {
+    "pivot": [
+      813,
+      3522
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/land.png": {
+    "pivot": [
+      758,
+      3168
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/peek-left.png": {
+    "pivot": [
+      629,
+      3618
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/peek-right.png": {
+    "pivot": [
+      1160,
+      3618
+    ],
+    "scale": 8.39047619047619
+  },
+  "actions/peek-top.png": {
+    "pivot": [
+      1456,
+      81
+    ],
+    "scale": 8.39047619047619
+  },
+  "masks/Neutral.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Annoyed.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Attentive.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Concerned.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Embarrassed.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Excited.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Flirty.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Focused.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Happy.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Laughing.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Sad.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Skeptical.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Sleepy.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Smirk.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Surprised.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Thinking.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Sleeping.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Blink.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Many-Eyes.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  },
+  "masks/Blank.png": {
+    "pivot": [
+      496,
+      1006
+    ],
+    "scale": 10
+  }
+}
